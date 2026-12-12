@@ -1,0 +1,6 @@
+dataset,experiment,num_clients,noise_multiplier,final_test_accuracy,accuracy_drop_vs_baseline
+Heart Disease Cleveland,Centralised Baseline,-,-,0.8333,0.0000
+Heart Disease Cleveland,FL (no DP),5,0.0,0.8333,0.0000
+Heart Disease Cleveland,FL+DP(noise=0.5),5,0.5,0.6833,0.1500
+Heart Disease Cleveland,FL+DP(noise=1.0),5,1.0,0.5333,0.3000
+Heart Disease Cleveland,FL+DP(noise=2.0),5,2.0,0.8167,0.0167

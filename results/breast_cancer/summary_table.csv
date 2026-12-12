@@ -1,0 +1,6 @@
+dataset,experiment,num_clients,noise_multiplier,final_test_accuracy,accuracy_drop_vs_baseline
+Breast Cancer Wisconsin,Centralised Baseline,-,-,0.9561,0.0000
+Breast Cancer Wisconsin,FL (no DP),5,0.0,0.9649,-0.0088
+Breast Cancer Wisconsin,FL+DP(σ=0.5),5,0.5,0.9386,0.0175
+Breast Cancer Wisconsin,FL+DP(σ=1.0),5,1.0,0.9035,0.0526
+Breast Cancer Wisconsin,FL+DP(σ=2.0),5,2.0,0.7544,0.2018

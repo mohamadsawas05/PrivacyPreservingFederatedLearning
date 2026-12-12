@@ -1,0 +1,6 @@
+dataset,experiment,num_clients,noise_multiplier,final_test_accuracy,accuracy_drop_vs_baseline
+Pima Indians Diabetes,Centralised Baseline,-,-,0.7597,0.0000
+Pima Indians Diabetes,FL (no DP),5,0.0,0.7078,0.0519
+Pima Indians Diabetes,FL+DP(σ=0.5),5,0.5,0.6494,0.1104
+Pima Indians Diabetes,FL+DP(σ=1.0),5,1.0,0.6494,0.1104
+Pima Indians Diabetes,FL+DP(σ=2.0),5,2.0,0.6688,0.0909
