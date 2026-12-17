@@ -102,7 +102,7 @@ The model is deliberately simple, so any difference comes from federation and pr
 Tested with Python 3.13.
 
 ```bash
-git clone https://github.com/mohamadsawas05-cell/PrivacyPreservingFederatedLearning.git
+git clone https://github.com/mohamadsawas05/PrivacyPreservingFederatedLearning.git
 cd PrivacyPreservingFederatedLearning
 python -m venv .venv
 source .venv/bin/activate
